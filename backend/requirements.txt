@@ -1,0 +1,31 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+pymongo
+python-dotenv
+
+# Machine Learning
+torch==2.15.0
+torchaudio==2.11.1
+torchvision==0.29.2
+transformers==5.27.1
+accelerate==1.16.0
+safetensors==0.8.0
+
+# Audio processing
+librosa==1.0.1
+soundfile==0.14.0
+soxr==1.2.0
+
+# Image and video processing
+opencv-python==5.1.0.95
+pillow==13.0.0
+numpy==2.5.5
+
+# Additional ML dependencies
+scikit-learn==1.10.0
+scipy==1.18.1
+
+
+onnxruntime

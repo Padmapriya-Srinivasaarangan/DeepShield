@@ -1,0 +1,59 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test and debug files
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+video_error.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# Model cache
+.cache/
+huggingface_cache/
+transformers_cache/
+
+# Local datasets and sample media
+samples/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp3
+*.wav
+*.flac
+*.mp4
+*.avi
+*.mov
+
+
+# Pretrained model files
+models/

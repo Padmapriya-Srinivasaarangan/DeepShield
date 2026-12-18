@@ -1,0 +1,269 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  background: #080b16;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  padding: 28px 20px;
+  background: #0d1120;
+  border-right: 1px solid #20253a;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+}
+
+/* DEEPSHIELD LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 50px;
+}
+
+.logo-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-shrink: 0;
+  background: transparent;
+}
+
+.sidebar-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.logo-name {
+  font-size: 22px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #a78bfa;
+}
+
+/* NAVIGATION */
+
+.nav-title {
+  color: #707990;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 25px 0 14px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px;
+  margin-bottom: 8px;
+  color: #9ba4ba;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nav-item.active,
+.nav-item:hover {
+  color: white;
+  background: #211a42;
+}
+
+/* MAIN CONTENT */
+
+.main {
+  width: calc(100% - 250px);
+  margin-left: 250px;
+  padding: 35px 45px;
+}
+
+/* TOPBAR */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.topbar p {
+  color: #858da3;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.status {
+  background: #142d29;
+  color: #5ee0b0;
+  border: 1px solid #225447;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+  margin-bottom: 35px;
+}
+
+.welcome h1 {
+  font-size: clamp(25px, 3vw, 34px);
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #9099af;
+  line-height: 1.7;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* DETECTION MODULES */
+
+.section-title {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.detector-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.detector-card {
+  background: #111729;
+  border: 1px solid #252d45;
+  border-radius: 16px;
+  padding: 24px;
+  transition: 0.25s;
+}
+
+.detector-card:hover {
+  transform: translateY(-4px);
+  border-color: #7955f5;
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #241d49;
+  color: #a78bfa;
+  margin-bottom: 20px;
+}
+
+.detector-card h3 {
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.detector-card p {
+  color: #929bb0;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+.analyze-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  color: white;
+  padding: 11px 17px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #7046e8, #4c6fe8);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.analyze-btn:hover {
+  opacity: 0.85;
+}
+
+/* BOTTOM NOTE */
+
+.bottom-note {
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #252d45;
+  border-radius: 13px;
+  color: #929bb0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 70px;
+    padding: 20px 10px;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  .logo-name,
+  .nav-title,
+  .nav-label {
+    display: none;
+  }
+
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav-item {
+    justify-content: center;
+    padding: 14px 5px;
+  }
+
+  .main {
+    width: calc(100% - 70px);
+    margin-left: 70px;
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 550px) {
+  .detector-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

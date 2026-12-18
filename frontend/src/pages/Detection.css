@@ -1,0 +1,243 @@
+
+.detection-page {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 10px;
+  color: #f1f0ff;
+}
+
+.detection-heading {
+  margin-bottom: 30px;
+}
+
+.detection-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.detection-heading h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.detection-heading p {
+  color: #9997b5;
+  font-size: 15px;
+}
+
+.detection-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.detection-tabs button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 15px 10px;
+  border: 1px solid #292641;
+  border-radius: 12px;
+  background: #151429;
+  color: #aaa8c5;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.detection-tabs button:hover,
+.detection-tabs button.active {
+  background: #28204c;
+  border-color: #8b5cf6;
+  color: #c4b5fd;
+}
+
+.detection-panel {
+  background: #151429;
+  border: 1px solid #292641;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.detection-panel h2 {
+  font-size: 21px;
+  margin: 0 0 22px;
+}
+
+.detection-panel textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 220px;
+  resize: vertical;
+  padding: 18px;
+  border: 1px solid #35314f;
+  border-radius: 12px;
+  outline: none;
+  background: #0e0d1d;
+  color: #f1f0ff;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.detection-panel textarea:focus {
+  border-color: #8b5cf6;
+}
+
+.detection-panel textarea::placeholder {
+  color: #77748f;
+}
+
+.upload-area {
+  border: 2px dashed #494064;
+  border-radius: 15px;
+  background: #100f20;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.upload-area label {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #a78bfa;
+}
+
+.upload-area label h3 {
+  color: #eeeaff;
+  margin: 15px 0 5px;
+}
+
+.upload-area label p {
+  color: #aaa8c5;
+  margin: 5px;
+}
+
+.upload-area label span {
+  color: #77748f;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.selected-file {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 500px;
+  margin: 25px auto 0;
+  padding: 12px 15px;
+  background: #24203d;
+  border-radius: 9px;
+  color: #ddd6fe;
+  overflow-wrap: anywhere;
+}
+
+.selected-file button {
+  border: none;
+  background: transparent;
+  color: #fca5a5;
+  cursor: pointer;
+}
+
+.analyze-button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #7c3aed, #6366f1);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.analyze-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px #7c3aed40;
+}
+
+.analyze-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.spin {
+  animation: detection-spin 1s linear infinite;
+}
+
+@keyframes detection-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error-message {
+  margin-top: 20px;
+  padding: 14px;
+  background: #451b2a;
+  border: 1px solid #9f354e;
+  color: #fda4af;
+  border-radius: 9px;
+}
+
+.result-panel {
+  margin-top: 25px;
+  padding: 22px;
+  border: 1px solid #514078;
+  border-radius: 12px;
+  background: #100f20;
+}
+
+.result-panel h3 {
+  color: #c4b5fd;
+}
+
+.result-panel pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #ddd6fe;
+  font-size: 13px;
+}
+
+.result-panel p {
+  color: #9997b5;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .detection-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detection-heading h1 {
+    font-size: 25px;
+  }
+
+  .detection-panel {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .detection-tabs button {
+    font-size: 11px;
+    flex-direction: column;
+  }
+}
